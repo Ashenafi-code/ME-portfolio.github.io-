@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Ashenafi Tsegaye | Graduate Mechanical Engineer & Data Specialist</title>
+
+  <link href="fonts.googleapis.com" rel="stylesheet">
+  <script src="cdn.jsdelivr.net"></script>
+  <link rel="stylesheet" href="cdnjs.cloudflare.com">
+
+  <style>
+    :root {
+      --primary: #facc15;
+      --secondary: #38bdf8;
+      --bg: #020617;
+      --glass: rgba(15, 23, 42, 0.7);
+      --border: rgba(255, 255, 255, 0.1);
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { 
+      background-color: var(--bg); 
+      color: #f1f5f9; 
+      font-family: 'Poppins', sans-serif;
+      overflow-x: hidden;
+    }
+
+    h1, h2, h3, .accent-font { font-family: 'Space Grotesk', sans-serif; }
+
+    /* FIRST PAGE - HERO SECTION */
+    .hero {
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      padding: 0 10%;
+      background: radial-gradient(circle at 100% 0%, #1e293b 0%, #020617 100%);
+      gap: 4rem;
+    }
+
+    .hero-text { flex: 1.2; }
+    .hero-image { flex: 0.8; display: flex; justify-content: center; }
+
+    .profile-frame {
+      width: 350px;
+      height: 450px;
+      border: 2px solid var(--primary);
+      border-radius: 30px;
+      padding: 12px;
+      position: relative;
+    }
+
+    .profile-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 20px;
+      background: #1e293b;
+    }
+
+    .hero-text h1 { font-size: clamp(2.5rem, 5vw, 4.5rem); line-height: 1.1; margin-bottom: 1rem; }
+    .hero-text .subtitle { font-size: 1.2rem; color: var(--secondary); margin-bottom: 1.5rem; display: block; font-weight: 600; letter-spacing: 1px;}
+    
+    .mission-statement {
+      font-size: 1.1rem;
+      color: #cbd5e1;
+      border-left: 4px solid var(--primary);
+      padding-left: 20px;
+      margin-bottom: 2.5rem;
+      max-width: 600px;
+      line-height: 1.8;
+    }
+
+    /* SKILLS GRID */
+    section { padding: 6rem 10%; }
+    .section-title { font-size: 2.5rem; margin-bottom: 3rem; text-align: center; }
+    .section-title span { color: var(--primary); }
+
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 2rem;
+    }
+
+    .skills-column {
+      background: var(--glass);
+      border: 1px solid var(--border);
+      padding: 2rem;
+      border-radius: 20px;
+    }
+
+    .skills-column h3 { color: var(--primary); margin-bottom: 1.5rem; }
+
+    .skills-list { list-style: none; }
+    .skills-list li { margin-bottom: 0.8rem; display: flex; align-items: center; font-size: 0.95rem; }
+    .skills-list li::before { content: "▹"; color: var(--secondary); margin-right: 10px; }
+
+    /* DIGITAL PROJECTS */
+    .project-card {
+      background: var(--glass);
+      border: 1px solid var(--border);
+      padding: 2rem;
+      border-radius: 24px;
+      transition: 0.3s ease;
+    }
+
+    .project-card:hover { border-color: var(--secondary); transform: translateY(-5px); }
+    .project-card h4 { color: var(--secondary); font-size: 1.2rem; margin-bottom: 1rem; }
+    .project-card .impact { color: var(--primary); font-weight: 600; margin-top: 1rem; display: block; font-size: 0.85rem;}
+
+    .btn-main {
+      padding: 1rem 2rem;
+      background: var(--primary);
+      color: var(--bg);
+      text-decoration: none;
+      font-weight: 700;
+      border-radius: 10px;
+      display: inline-block;
+      transition: 0.3s;
+    }
+
+    @media (max-width: 992px) {
+      .hero { flex-direction: column-reverse; text-align: center; padding: 120px 5% 50px; height: auto;}
+      .profile-frame { width: 280px; height: 350px; }
+      .mission-statement { margin: 2rem auto; text-align: left; }
+    }
+  </style>
+</head>
+<body>
+
+<div class="hero">
+  <div class="hero-text">
+    <span class="subtitle">MECHANICAL ENGINEERING GRADUATE</span>
+    <h1>Ashenafi Tsegaye</h1>
+    <div class="mission-statement">
+      "I am a Mechanical Engineering graduate from <strong>Arba Minch University</strong> who bridges the gap between physical machinery and digital intelligence. By combining core mechanical design with self-taught <strong>Data Science</strong> and <strong>Data Analysis</strong>, I build systems that are data-driven, efficient, and future-ready."
+    </div>
+    <a href="ashenafi.tsegayeds@gmail.com" class="btn-main">Contact for Opportunities</a>
+  </div>
+
+  <div class="hero-image">
+    <div class="profile-frame">
+      <img src="pp.jpg" alt="Ashenafi Tsegaye - Mechanical Engineering Graduate">
+    </div>
+  </div>
+</div>
+
+<section id="skills">
+  <h2 class="section-title">Technical <span>Toolkit</span></h2>
+  <div class="skills-grid">
+    <div class="skills-column">
+      <h3>Mechanical Core</h3>
+      <ul class="skills-list">
+        <li>SolidWorks / AutoCAD</li>
+        <li>ANSYS </li>
+        <li>Manufacturing Design</li>
+        <li>Thermodynamics & Materials</li>
+      </ul>
+    </div>
+    <div class="skills-column">
+      <h3>Data Science (Self-Taught)</h3>
+      <ul class="skills-list">
+        <li>Python (NumPy, Pandas, SciPy)</li>
+        <li>Data Visualization (Matplotlib)</li>
+        <li>Power BI Dashboards</li>
+        <li>Predictive Data Modeling</li>
+      </ul>
+    </div>
+    <div class="skills-column">
+      <h3>Cloud & Systems</h3>
+      <ul class="skills-list">
+        <li>AWS Cloud Practitioner Skills</li>
+        <li>Notion ( Systems Design)</li>
+        <li>Project Management</li>
+      
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <h2 class="section-title">Digital & <span>Data Solutions</span></h2>
+  <div class="skills-grid">
+    <div class="project-card">
+      <i class="fab fa-python" style="font-size: 2rem; color: var(--primary); margin-bottom:1rem;"></i>
+      <h4>Engineering Automation</h4>
+      <p>Developed Python scripts to automate complex calculations, reducing manual error and processing time.</p>
+      <span class="impact">Skills: NumPy, Pandas, Matplotlib</span>
+    </div>
+
+    <div class="project-card">
+      <i class="fas fa-chart-line" style="font-size: 2rem; color: var(--primary); margin-bottom:1rem;"></i>
+      <h4>Operational Dashboards</h4>
+      <p>Interactive Power BI dashboards to track equipment maintenance and operational efficiency.</p>
+      <span class="impact">Skills: Power BI, Advanced Excel</span>
+    </div>
+
+    <div class="project-card">
+      <i class="fas fa-project-diagram" style="font-size: 2rem; color: var(--primary); margin-bottom:1rem;"></i>
+      <h4>Agile Engineering Workspace</h4>
+      <p>Customized Notion template for project management, tracking BOMs and task deadlines.</p>
+      <span class="impact">Skills: Notion Systems Design, Project Management</span>
+    </div>
+
+    <div class="project-card">
+      <i class="fab fa-aws" style="font-size: 2rem; color: var(--primary); margin-bottom:1rem;"></i>
+      <h4>Cloud Infrastructure (AWS)</h4>
+      <p>Leveraging S3, EC2 , Lambda, and RDS for scalable data storage and hosting engineering applications.</p>
+      <span class="impact">Skills: AWS Cloud Practitioner, S3, EC2, Lambda, RDS, Data Backups</span>
+    </div>
+
+
+    <div class="project-card">
+      <i class="fas fa-chart-line" style="font-size: 2rem; color: var(--primary); margin-bottom:1rem;"></i>
+      <h4>Predictive Analysis</h4>
+      <p>Applying data science techniques to mechanical datasets to predict equipment maintenance needs.</p>
+      <span class="impact">Skills: Python, Machine Learning, ETL/ELT, Statistical Analysis</span>
+    </div>
+
+    <div class="project-card">
+      <i class="fas fa-table" style="font-size: 2rem; color: var(--primary); margin-bottom:1rem;"></i>
+      <h4>Industrial Dashboards</h4>
+      <p>Interactive Power BI dashboards designed to visualize operational efficiency and cost-savings.</p>
+      <span class="impact">Skills: Power BI, Advanced Excel</span>
+    </div>
+  </div>
+</section>
+
+
+<footer style="text-align: center; padding: 4rem; border-top: 1px solid var(--border); color: #64748b;">
+  <p>© 2026 Ashenafi Tsegaye · Arba Minch University</p>
+  <p style="font-size: 0.8rem; margin-top: 5px;">Mechanical Engineering Graduate | Data Science Enthusiast</p>
+</footer>
+
+</body>
+</html>
